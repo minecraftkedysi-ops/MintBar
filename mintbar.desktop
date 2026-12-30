@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=MintBar
+GenericName=Floating Taskbar
+GenericName[tr]=Yüzen Görev Çubuğu
+Comment=Linux Mint için yüzen adalar görev çubuğu
+Exec=mintbar
+Icon=distributor-logo-linux-mint
+Terminal=false
+Categories=System;Utility;
+Keywords=dock;taskbar;panel;mint;mintbar;

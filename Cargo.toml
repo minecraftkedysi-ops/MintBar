@@ -1,0 +1,12 @@
+[package]
+name = "mintbar"
+version = "0.2.0"
+edition = "2021"
+description = "Linux Mint (Cinnamon / X11) için yüzen adalar görev çubuğu"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

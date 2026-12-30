@@ -1,0 +1,10 @@
+/target
+*.exe
+*.pdb
+*.log
+.env*
+.claude/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
